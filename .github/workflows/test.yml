@@ -49,6 +49,8 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          # ok: just a little kb
+          #retention-days: 1
           name: generated-sources${{ matrix.unity }}${{ matrix.merge }}${{ matrix.configuration }}
           path: ./.generated/**
           include-hidden-files: true
