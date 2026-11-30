@@ -34,7 +34,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          retention-days: 1
+          # ok (just a little kb)  retention-days: 1
           name: ${{ github.job }}${{ matrix.unity }}${{ matrix.merge }}${{ matrix.configuration }}
           path: ./.generated/**
           include-hidden-files: true
